@@ -1,9 +1,9 @@
-#KU-Polls
+# KU-Polls
 
-##Home
+## Home
 
-##Vision and Scope
+## Vision and Scope
 
-##Requirements
+## Requirements
 
-##Project Plan
+## Project Plan
