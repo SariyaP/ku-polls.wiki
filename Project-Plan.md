@@ -16,10 +16,10 @@ Project documents include:
 ## Workflow
 To be added
 ## Technology and Tools
-- The application is written in Python
+- The application is written in Python using the Django web framework
 - Github Wiki for project documents
 - Github Project for backlog, planning, and iteration tasks
-- Pycharm for coding and running tests
+- PyCharm IDE for coding and running tests
 ## Timeline
 To be added
 ### Milestones
