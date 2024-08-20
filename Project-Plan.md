@@ -14,10 +14,13 @@ Project documents include:
 - Summary of Retrospectives
 - Software Design Documents
 ## Workflow
+To be added
 ## Technology and Tools
 - The application is written in Python
 - Github Wiki for project documents
 - Github Project for backlog, planning, and iteration tasks
 - Pycharm for coding and running tests
 ## Timeline
+To be added
 ### Milestones
+To be added
