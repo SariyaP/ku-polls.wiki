@@ -1,9 +1,7 @@
 # KU-Polls
+This project was created for collecting information by using polls
 
-## Home
-
-## Vision and Scope
-
-## Requirements
-
-## Project Plan
+## Documents
+- [Vision and Scope]
+- [Requirements]
+- [Project Plan]
