@@ -8,3 +8,4 @@ This project was created for collecting information by using polls
 
 ## Iteration Plan
 - [Iteration 1](../../wiki/Iteration-1-Plan)
+- [Iteration 2](../../wiki/Iteration-2-Plan)
