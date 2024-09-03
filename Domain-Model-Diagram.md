@@ -10,3 +10,7 @@ Choice class contain question, choice_text, votes which refer to only one questi
 Question class contain queston_text, pub_date, end_date which in one question can have many choices
 
 Choice class contain question, choice_text, votes which refer to only one question
+
+## Iteration 3
+![image](https://github.com/user-attachments/assets/8b5e7cbd-c072-4c4c-81ff-1c9b90d24be9)
+User can only submit 1 vote for each question.
